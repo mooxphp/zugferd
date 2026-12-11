@@ -1,30 +1,50 @@
-/vendor/
-node_modules/
+# Environment
+.env
+.env.backup
+
+# Composer
+/vendor
+composer.lock
+auth.json
+
+# NPM / Node
+/node_modules
 npm-debug.log
+package-lock.json
+
+# Laravel
+/public/hot
+/public/storage
+/storage/*.key
+
+# PHPUnit
+.phpunit.result.cache
+phpunit.xml
+
+# Yarn
 yarn-error.log
 
-# Laravel 4 specific
-bootstrap/compiled.php
-app/storage/
+# PHPStan
+/build
+phpstan.neon
 
-# Laravel 5 & Lumen specific
-public/storage
-public/hot
+# Testbench
+testbench.yaml
+/workbench/*
 
-# Laravel 5 & Lumen specific with changed public path
-public_html/storage
-public_html/hot
+# PHP CS Fixer
+.php-cs-fixer.cache
 
-storage/*.key
-.env
-Homestead.yaml
+# Homestead
 Homestead.json
-/.vagrant
-.phpunit.result.cache
+Homestead.yaml
 
-/public/build
-/storage/pail
-.env.backup
-.env.production
-.phpactor.json
-auth.json
+# IDEs
+/.idea
+/.vscode
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
