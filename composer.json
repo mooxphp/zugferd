@@ -19,7 +19,7 @@
     ],
     "require": {
         "horstoeko/zugferd": "^1",
-        "moox/core": "5.2.0"
+        "moox/core": "5.3.0"
     },
     "autoload": {
         "psr-4": {
@@ -44,7 +44,7 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require-dev": {
-        "moox/devtools": "5.2.0"
+        "moox/devtools": "5.3.0"
     },
     "config": {
         "allow-plugins": {
